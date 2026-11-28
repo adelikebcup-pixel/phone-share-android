@@ -1,0 +1,14 @@
+.gradle/
+.build/
+**/build/
+local.properties
+.tools/
+*.log
+tests/.classes/
+tests/.runtime/
+dist/
+*.keystore
+*.jks
+.env
+.env.*
+!.env.example

@@ -1,0 +1,94 @@
+{
+  "version": "1.0.2",
+  "apkHash": "02B48346E15E9D6714AAF477C65881AB6E52937CBD7C0F6DE0C42C765F91AF6C",
+  "executedAtAsiaShanghai": "2026-10-11T10:30:51+08:00",
+  "services": [
+    "Production JVM HTTP with real image adapters and isolated fixture files on 18080",
+    "Final APK on isolated Android API 26 emulator, accessed through adb loopback forwarding on 8080"
+  ],
+  "listGridSwitch": "passed; list to grid to list retains selected file",
+  "selection": {
+    "retainedAcrossSizeChanges": true,
+    "partialSelectIndeterminate": true,
+    "gridSelectAllSelected": 6,
+    "gridUnselectAllSelected": 0,
+    "emptyResultsSelectAllDisabled": true
+  },
+  "desktopGrid": {
+    "viewportWidth": 1280,
+    "photoCards": 6,
+    "height120Columns": 6,
+    "height180Columns": 4,
+    "height280Columns": 3,
+    "measuredThumbnailHeights": [
+      120,
+      280
+    ],
+    "horizontalOverflow": false,
+    "longNameOver150CharactersWraps": true,
+    "allSixPhotoThumbnailsDecoded": true
+  },
+  "mobileGrid": {
+    "viewport": "390x844",
+    "height120Columns": 2,
+    "height280Columns": 1,
+    "horizontalOverflowAtBothSizes": false,
+    "actionButtonsWithinCard": true,
+    "visiblePhotoThumbnailDecoded": true,
+    "belowFoldThumbnails": "lazy-loaded when scrolled into view"
+  },
+  "preferences": {
+    "refreshRestoresGridAnd280": true,
+    "newTabSameAddressRestoresGridAnd180": true,
+    "scope": "current browser and origin",
+    "storageFailure": "source review: reads and writes caught; in-memory preferences remain usable"
+  },
+  "gridRecursiveExe": {
+    "fileCount": 2,
+    "folderCount": 0,
+    "pathsShown": "program samples three levels below root"
+  },
+  "gridSizeSorting": "passed; 6.22 KB before 6.75 KB",
+  "emptySearchViewSwitch": "passed; no-results message remains and selection disabled",
+  "gridPhotoNavigation": {
+    "observedCounters": [
+      "1 / 6",
+      "2 / 6",
+      "6 / 6"
+    ],
+    "boundaryButtonsDisabled": true
+  },
+  "realApkGridVideo": {
+    "fileCount": 2,
+    "requestedSize": 280,
+    "decodedDimensions": [
+      [
+        158,
+        280
+      ],
+      [
+        158,
+        280
+      ]
+    ],
+    "playedPaused": false,
+    "durationSeconds": 1.797856,
+    "nextTitle": "second-video.mp4",
+    "nextOriginalPath": "media/deep/second-video.mp4",
+    "nextPaused": true,
+    "videoElementsAfterSwitch": 1,
+    "mediaElementsAfterClose": 0
+  },
+  "screenshots": [
+    "dist/web-grid-1.0.2.jpg",
+    "dist/web-grid-mobile-1.0.2.jpg",
+    "dist/web-grid-video-1.0.2.jpg"
+  ],
+  "previousEvidence": {
+    "browser": "tests/browser-results-1.0.1.json",
+    "native": "tests/native-results-1.0.1.json",
+    "backend": "tests/latest-integration-results.json",
+    "backendNote": "Four production backend files byte-equal to 1.0.1 source package; previous 63 passed / 0 failed / 1 skip results retained with original timestamp. Full suite was not rerun for this UI update."
+  },
+  "cleanup": "Temporary browser tabs closed and viewport override reset"
+}

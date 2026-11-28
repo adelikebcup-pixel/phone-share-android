@@ -1,0 +1,19 @@
+{
+  "executedOnAsiaShanghai": "2026-10-11",
+  "service": "production HttpServer with isolated JVM Context and test files",
+  "desktopLayout": "passed",
+  "mobileViewport": {"width": 390, "height": 844, "documentWidth": 390, "horizontalOverflow": false},
+  "recursiveAudioSearch": "passed: actual WAV found in child directory",
+  "audioPlayback": {"passed": true, "pausedAfterPlay": false, "playbackRate": 1.5},
+  "audioStop": {"passed": true, "paused": true, "muted": true, "currentTime": 0},
+  "videoPlayback": {"passed": true, "format": "MP4", "decodedWidth": 1080, "decodedHeight": 1920, "readyState": 4},
+  "videoSeekAndPause": {"passed": true, "currentTime": 1.02827, "paused": true, "muted": true},
+  "closeMedia": {"passed": true, "remainingAudioVideoElements": 0},
+  "donationImage": {"passed": true, "source": "/donation.png", "width": 1242, "height": 1692},
+  "nestedShareUnlock": "passed: correct protected child requested, unlocked and listed its file",
+  "remoteSettingsForm": "passed: authenticated and displayed device/title/subtitle/limit/shares fields",
+  "organizePreviewAndExecute": "passed: previewed three moves, confirmation moved three isolated test files and displayed success",
+  "multiSelectToolbar": "passed",
+  "nativeFormZipResponse": {"passed": true, "transport": "application/x-www-form-urlencoded", "zipEntries": 4, "integrity": "passed"},
+  "limitations": ["The in-app browser did not deliver a completion event for the iframe download; the same native form request was independently verified to return a valid ZIP.", "No real phone was used. Actual Android 11-15 permission dialogs and vendor background policies require device compatibility checks."]
+}

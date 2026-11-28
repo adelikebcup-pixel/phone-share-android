@@ -1,0 +1,127 @@
+{
+  "version": "1.0.1",
+  "apkHash": "62EEBDD239A52D31832FCD780DC635960E1A94A3E8C9056C7D72169EF4D1682E",
+  "executedAtAsiaShanghai": "2026-10-11T04:37:30.801525+08:00",
+  "services": [
+    "Production JVM HTTP with real ImageIO image adapters and isolated fixture files",
+    "Final APK on isolated Android API 26 emulator, accessed through adb loopback forwarding"
+  ],
+  "exeCategory": {
+    "passed": true,
+    "extensions": [
+      ".exe",
+      ".EXE"
+    ],
+    "recursiveDepth": 3,
+    "folderRows": 0,
+    "sourcePathsShown": true
+  },
+  "categorySearchIntersection": "passed: narrowed the recursive photo category to one matching child file",
+  "photoThumbnails": {
+    "passed": true,
+    "dimensions": [
+      [
+        160,
+        120
+      ],
+      [
+        120,
+        160
+      ]
+    ],
+    "transport": "bounded JPEG from real source images"
+  },
+  "photoNavigation": {
+    "passed": true,
+    "next": "second image, position 2/2, next disabled",
+    "previous": "first image, position 1/2, previous disabled",
+    "singleResult": "position 1/1, both buttons disabled",
+    "remainingImages": 1
+  },
+  "nativeVideoThumbnails": {
+    "passed": true,
+    "count": 2,
+    "dimensions": [
+      [
+        90,
+        160
+      ],
+      [
+        90,
+        160
+      ]
+    ],
+    "generator": "actual Android MediaMetadataRetriever"
+  },
+  "nativeVideoNavigation": {
+    "passed": true,
+    "beforeSwitch": {
+      "paused": false,
+      "muted": false,
+      "time": 0.005504
+    },
+    "afterSwitch": {
+      "title": "second-video.mp4",
+      "sourcePath": "media/deep/second-video.mp4",
+      "position": "2/2",
+      "paused": true,
+      "videoElementCount": 1,
+      "nextDisabled": true
+    },
+    "previous": "returned to playback-test.mp4 at position 1/2"
+  },
+  "nativeVideoStop": {
+    "passed": true,
+    "paused": true,
+    "muted": true,
+    "currentTime": 0
+  },
+  "nativeVideoClose": {
+    "passed": true,
+    "audioVideoElementCount": 0,
+    "dialogOpen": false
+  },
+  "nativePhotoThumbnails": {
+    "passed": true,
+    "dimensions": [
+      [
+        90,
+        160
+      ],
+      [
+        120,
+        160
+      ],
+      [
+        160,
+        120
+      ]
+    ],
+    "exifOrientation6": "portrait preserved"
+  },
+  "mobileLayout": {
+    "passed": true,
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 390,
+    "mediaDialogWidth": 358,
+    "all8TypeButtonsVisible": true
+  },
+  "desktopLayout": "passed",
+  "upgradeSettingsVisible": "passed: preserved name, title, subtitle and shared folder from 1.0.0",
+  "screenshots": [
+    "dist/web-types-1.0.1.jpg",
+    "dist/web-mobile-1.0.1.jpg",
+    "dist/web-preview-mobile-1.0.1.jpg",
+    "dist/web-video-1.0.1.jpg",
+    "dist/web-video-preview-1.0.1.jpg",
+    "dist/web-exe-1.0.1.jpg"
+  ],
+  "previousReleaseBrowserReport": "tests/browser-results-1.0.0.json",
+  "limitations": [
+    "No physical phone was installed or used. Android 11-15 permission dialogs and vendor background policies remain outside current emulator coverage.",
+    "JVM video thumbnail adapter intentionally cannot return fabricated frames; positive video thumbnail results above used the actual final APK."
+  ]
+}

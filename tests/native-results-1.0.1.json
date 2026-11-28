@@ -1,0 +1,58 @@
+{
+  "serial": "emulator-5580",
+  "activityStart": "passed",
+  "foregroundService": "passed",
+  "recursiveSearch": "passed",
+  "storagePermissions": "granted",
+  "realNativeThumbnails": [
+    {
+      "height": 120,
+      "width": 160,
+      "kind": "image",
+      "jpegBytes": 1142,
+      "status": "passed",
+      "path": "thumbnail-test.png"
+    },
+    {
+      "height": 160,
+      "width": 120,
+      "kind": "image-exif",
+      "jpegBytes": 1144,
+      "status": "passed",
+      "path": "media/deep/orientation-6.jpg"
+    },
+    {
+      "height": 160,
+      "width": 90,
+      "kind": "video",
+      "jpegBytes": 3038,
+      "status": "passed",
+      "path": "playback-test.mp4"
+    },
+    {
+      "height": 160,
+      "width": 90,
+      "kind": "video",
+      "jpegBytes": 3038,
+      "status": "passed",
+      "path": "media/deep/second-video.mp4"
+    }
+  ],
+  "byteRange": "passed",
+  "recursiveExeCategory": "passed",
+  "fatalException": false,
+  "defaultCap": "5 GiB",
+  "apkHash": "62EEBDD239A52D31832FCD780DC635960E1A94A3E8C9056C7D72169EF4D1682E",
+  "typeSearchIntersection": "passed",
+  "executedAtAsiaShanghai": "2026-10-11 04:37:05 +08:00",
+  "realStorageUpload": "passed",
+  "classifyPreview": "passed",
+  "platform": "Android API 26 emulator",
+  "shareId": "b96c7f16-7170-4596-9691-7bfa38b06be5",
+  "inlineSandbox": "passed",
+  "upgradeFromVersion": "1.0.0",
+  "upgradeToVersion": "1.0.1",
+  "upgradePreservesDeviceNameTitleSubtitleShares": "passed",
+  "manualStop": "passed",
+  "warmResumeAutoStart": "passed; existing Activity brought to foreground, no force-stop"
+}

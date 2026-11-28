@@ -1,0 +1,92 @@
+{
+  "activityStart": "passed",
+  "apkHash": "02B48346E15E9D6714AAF477C65881AB6E52937CBD7C0F6DE0C42C765F91AF6C",
+  "recursiveExeCategory": "passed",
+  "typeSearchIntersection": "passed",
+  "executedAtAsiaShanghai": "2026-10-11 10:27:32 +08:00",
+  "realNativeThumbnails": [
+    {
+      "status": "passed",
+      "jpegBytes": 1142,
+      "width": 160,
+      "kind": "image",
+      "height": 120,
+      "path": "thumbnail-test.png"
+    },
+    {
+      "status": "passed",
+      "jpegBytes": 1144,
+      "width": 120,
+      "kind": "image-exif",
+      "height": 160,
+      "path": "media/deep/orientation-6.jpg"
+    },
+    {
+      "status": "passed",
+      "jpegBytes": 3038,
+      "width": 90,
+      "kind": "video",
+      "height": 160,
+      "path": "playback-test.mp4"
+    },
+    {
+      "status": "passed",
+      "jpegBytes": 3038,
+      "width": 90,
+      "kind": "video",
+      "height": 160,
+      "path": "media/deep/second-video.mp4"
+    },
+    {
+      "status": "passed",
+      "jpegBytes": 2064,
+      "requestedSize": 320,
+      "width": 320,
+      "kind": "image-large",
+      "height": 240,
+      "path": "thumbnail-test.png"
+    }
+  ],
+  "inlineSandbox": "passed",
+  "serial": "emulator-5580",
+  "foregroundService": "passed",
+  "appVersion": "1.0.2",
+  "shareId": "a080a59e-0962-404d-a2f8-5e3062d2045a",
+  "storagePermissions": "granted",
+  "realStorageUpload": "passed",
+  "platform": "Android API 26 emulator",
+  "classifyPreview": "passed",
+  "byteRange": "passed",
+  "recursiveSearch": "passed",
+  "fatalException": false,
+  "packagedTileControls": "passed",
+  "defaultCap": "5 GiB",
+  "upgradeFromVersion": "1.0.1",
+  "upgradeToVersion": "1.0.2",
+  "upgradePreservesDeviceNameTitleSubtitleSharesAndLimit": "passed",
+  "upgradePreservesAdminPassword": "passed; verified SHA256 fingerprint without logging plaintext",
+  "backendEvidence": {
+    "note": "Production backend unchanged; full suite not repeated for the web-only 1.0.2 change",
+    "report": "latest-integration-results.json",
+    "version": "1.0.1",
+    "failed": 0,
+    "skipped": 1,
+    "passed": 63
+  },
+  "cleanup": {
+    "executedAtAsiaShanghai": "2026-10-11 10:32:05 +08:00",
+    "previewApiStop": "passed; Java process exit 0",
+    "emulatorForwardsRemoved": [
+      "emulator-5580 tcp:8080",
+      "emulator-5580 tcp:18081"
+    ],
+    "emulatorNormalExit": "passed; no emulator/qemu process remains",
+    "nativeApiStop": "passed; foreground service absent",
+    "physicalDeviceActions": "none",
+    "listenerPortsReleased": [
+      8080,
+      18080,
+      18081
+    ]
+  }
+}

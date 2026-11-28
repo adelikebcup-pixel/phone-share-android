@@ -1,0 +1,331 @@
+{
+  "platformScope": "JVM Android preferences/assets and real ImageIO image adapters; positive video codec checks require actual Android",
+  "tests": [
+    {
+      "milliseconds": 32,
+      "name": "default download cap is 5 GiB",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 4,
+      "name": "public shares hide paths and passwords",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 7,
+      "name": "password protected share denies guest browsing",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 94,
+      "name": "wrong share password denied",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 97,
+      "name": "share unlock cookie allows protected files",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 38,
+      "name": "nested protected share cannot be bypassed through parent link",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 45,
+      "name": "recursive search does not disclose children of locked nested share",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 85,
+      "name": "nested share unlock permits access through parent link",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 4,
+      "name": "admin settings deny guest",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 4,
+      "name": "wrong admin password denied",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 4,
+      "name": "admin login and authenticated settings",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 2,
+      "name": "file mutations deny guest",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 46,
+      "name": "recursive search finds files and folders in child directories",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 21,
+      "name": "search stays under selected directory",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 85,
+      "name": "name sorting ascending and descending",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 79,
+      "name": "modified sorting ascending and descending",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 108,
+      "name": "size sorting ascending and descending",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 41,
+      "name": "folder size sorting measures complete recursive contents",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 239,
+      "name": "file type filters image video audio document archive exe are recursive and file only",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 41,
+      "name": "exe classification is case insensitive and reaches deep child directories",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 15,
+      "name": "type filter searches selected directory subtree without including parent files",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 82,
+      "name": "search and file type are intersected while retaining recursive results",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 222,
+      "name": "recursive categorized file results retain name time and size sorting",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 4,
+      "name": "unicode filename download",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 4,
+      "name": "byte range provides seek segment",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 7,
+      "name": "suffix and open ended ranges",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 5,
+      "name": "unsatisfiable range rejected",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 2,
+      "name": "empty file download returns no bytes",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 4,
+      "name": "inline SVG has sandboxed content policy",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 71,
+      "name": "image thumbnail returns decodable bounded JPEG with stable cache response",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 26,
+      "name": "EXIF orientation rotates thumbnail into upright portrait dimensions",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 214,
+      "name": "thumbnail passwords protect parent links and cached images",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 17,
+      "name": "thumbnail rejects unsupported type corrupt media and invalid request inputs",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 1,
+      "name": "encoded path traversal cannot access outside file",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 1,
+      "name": "absolute path cannot access outside file",
+      "status": "passed"
+    },
+    {
+      "reason": "Host does not permit test symbolic links: D:\\codex\\shoujigongxiang\\tests\\runs\\run-20261010-203436-768\\fixture\\outside-link.txt: 客户端没有所需的特权。",
+      "milliseconds": 0,
+      "name": "symbolic link outside shared root denied for file search and ZIP",
+      "status": "skipped"
+    },
+    {
+      "milliseconds": 1,
+      "name": "foreign Origin rejected for mutations",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 2,
+      "name": "foreign Host rejected",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 3,
+      "name": "mkdir creates new folder",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 1,
+      "name": "mkdir refuses traversal name",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 3,
+      "name": "same name upload returns conflict preserving original",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 6,
+      "name": "explicit overwrite replaces uploaded file",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 50,
+      "name": "interrupted overwrite preserves original and removes temporary file",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 5,
+      "name": "new binary upload with unicode filename",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 1,
+      "name": "upload traversal name rejected",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 3,
+      "name": "rename changes file name and preserves contents",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 5,
+      "name": "rename collision rejected",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 28,
+      "name": "bulk ZIP downloads selected file and recursive folder",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 1,
+      "name": "bulk ZIP refuses traversal selection",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 3,
+      "name": "remote settings rename device and web title",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 3,
+      "name": "remote settings reject listener port changes",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 5,
+      "name": "organize denies guests and rejects a single file share",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 320,
+      "name": "organize preview is read only and execution moves files safely by type",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 54,
+      "name": "configured cap rejects individual and aggregate oversized download",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 6,
+      "name": "batch delete removes file and recursive folder",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 116,
+      "name": "share password change invalidates existing unlock",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 3,
+      "name": "share revocation removes list and denies old link",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 13,
+      "name": "single file share can download root and cannot list siblings",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 190,
+      "name": "directory root rename updates path and invalidates unlock then root delete unshares",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 60074,
+      "name": "recursive search finds a target after more than 50000 unmatched entries",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 9,
+      "name": "admin password change invalidates existing admin cookie",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 1,
+      "name": "remote stop triggers native service callback",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 2,
+      "name": "server stop and start preserves functioning listener",
+      "status": "passed"
+    },
+    {
+      "milliseconds": 2,
+      "name": "server stop closes idle clients and releases listening port",
+      "status": "passed"
+    }
+  ],
+  "passed": 63,
+  "failed": 0,
+  "executedAtAsiaShanghai": "2026-10-11T04:35:43.065183400+08:00[Asia/Shanghai]",
+  "transport": "real TCP HTTP; unchanged production HttpServer, FileRepository and ShareStore",
+  "skipped": 1
+}
