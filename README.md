@@ -6,7 +6,7 @@ Android 手机本地文件共享工具，内置 HTTP 服务和中文响应式网
 
 ## 下载与交流
 
-- [下载最新安装包和源码](https://github.com/adelikebcup-pixel/phone-share-android/releases/latest)：Android APK 可直接安装，源码 ZIP 可用于自行构建。
+- [下载最新安装包和源码](https://github.com/adelikebcup-pixel/phone-share-android/releases/latest)：安装包为 `phone-share-1.0.2.apk`，完整源码为 `phone-share-source-1.0.2.zip`，校验文件为 `SHA256-1.0.2.txt`。Android APK 可直接安装，源码 ZIP 可用于自行构建。
 - [Telegram 交流社群](https://t.me/+J_krenP7rgw4M2Vl)：使用问题、反馈和建议都可以在群里沟通。
 - **需要商业授权，请先加入上述社群，联系群主取得书面授权后再使用。** 加群或下载本身不代表已获得商业授权。
 
@@ -22,7 +22,7 @@ Android 手机本地文件共享工具，内置 HTTP 服务和中文响应式网
 
 ## 安装与首次使用
 
-1. 从 [Releases](https://github.com/adelikebcup-pixel/phone-share-android/releases/latest) 下载 `手机共享-1.0.2.apk` 并传到 Android 手机安装，要求 Android 8.0（API 26）及以上。已有同一签名 1.0.0 / 1.0.1 的手机可直接安装此包覆盖升级，保留设置与共享项目。本地构建包位于 `dist/手机共享-1.0.2.apk`。此版本为本地签名的可安装版本，尚未发布到应用商店。
+1. 从 [Releases](https://github.com/adelikebcup-pixel/phone-share-android/releases/latest) 下载 `phone-share-1.0.2.apk` 并传到 Android 手机安装，要求 Android 8.0（API 26）及以上。已有同一签名 1.0.0 / 1.0.1 的手机可直接安装此包覆盖升级，保留设置与共享项目。本地构建包位于 `dist/手机共享-1.0.2.apk`，与发布的英文文件名安装包内容一致。此版本为本地签名的可安装版本，尚未发布到应用商店。
 2. 打开“手机共享”，共享服务默认开启。首次使用在 App 内点击“授权文件访问”：Android 11 及以上在系统页面开启“允许管理所有文件”；Android 8–10 允许文件读写。Android 13 及以上可允许通知，以便通过常驻通知停止服务。
 3. 点击“添加共享文件或文件夹”。点击文件夹进入，点击“共享此文件夹”选定目录，点击文件选定单文件；长按条目也可以选定。可为每个共享项目单独设置访问密码。
 4. 将电脑或另一部手机接入同一网络。用浏览器打开 App 显示的完整地址，例如 `http://192.168.1.5:8080`，或扫描连接页二维码。
